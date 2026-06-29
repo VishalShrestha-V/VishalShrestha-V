@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello , my name is Vishal Shrestha .<br>BACKEND DEVELOPER | C++| PYTHON || GEN AI | AI AGENTS 
+<br>BACKEND DEVELOPER | C++| PYTHON || GEN AI | AI AGENTS 
 
 
 ## 🌐 Socials:
